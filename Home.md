@@ -5,7 +5,7 @@ Welcome to the wiki for LaMa. This is a web-based application that allows its us
 ## Installation
 
 ## Guide to the interface
-
+[Link to USer Manual](full-URL-of-wiki-page)
 
 ## Dependencies
 
