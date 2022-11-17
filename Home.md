@@ -6,6 +6,7 @@ Welcome to the wiki for LaMa. This is a web-based application that allows its us
 
 ## Guide to the interface
 
+
 ## Dependencies
 
 ## Contributions
