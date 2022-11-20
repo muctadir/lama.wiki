@@ -22,7 +22,7 @@ After different users have labelled an artifact there could be conflict between 
 For a full list of features we refer the reader to the **Software User Manual (SUM)**, below we will briefly describe some of the more important advanced features for common use cases.
 
 * Artifacts can be viewed on the **artifact management page**. Additional info about labels given to artifacts can be seen by clicking on an artifact.
-* Segments from an artifact can be transformed into a new artifact **"split"**. Splitting of artifacts is done by highlighting the portion of the artifact to be split, and then clicking the **scissor icon** in the top right.
+* Segments from an artifact can be transformed into a new artifact, this operation is referred to as **"split"**. Splitting of artifacts is done by highlighting the portion of the artifact to be split, and then clicking the **scissor icon** in the top right.
 * The label management page displays all labels in a project, changes can be made to labels, such as editing names, merging labels.
 * Themes can be created to provide a logical grouping of labels, allowing for better analysis. Themes are created on the **theme management page**. Labels are assigned to themes on the label management page, or the theme management page.
 * Themes can be logically grouped with other themes to create a hierarchical view of the elements within a project.
