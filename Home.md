@@ -12,7 +12,12 @@ The tool was created to facilitate collaboration and peer feedback on labelled a
 [Link to User Manual](https://github.com/muctadir/lama/wiki/Guide-to-interface)
 
 ## Dependencies
-- Python 3.10.#
-- IDE (preferable)
+1. NodeJS ≥ 16.15
+2. Python ≥ 3.10
+3. Git ≥ 2.37.0
+4. pip ≥ 22.1.2
+5. Docker ≥ 20.10 (with compose plugin)
+6. IDE (optional, but recommended for easier development)
+
 
 ## Contributions
