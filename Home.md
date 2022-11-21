@@ -12,5 +12,7 @@ The tool was created to facilitate collaboration and peer feedback on labelled a
 [Link to User Manual](https://github.com/muctadir/lama/wiki/Guide-to-interface)
 
 ## Dependencies
+- Python 3.10.#
+- IDE (preferable)
 
 ## Contributions
