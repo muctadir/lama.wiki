@@ -8,6 +8,7 @@ Welcome to the wiki for LaMa.
 [Link to User Manual](https://github.com/muctadir/lama/wiki/Guide-to-interface)
 
 ## Dependencies
+These are the dependencies/tools without which LaMa may not work
 1. NodeJS ≥ 16.15
 2. Python ≥ 3.10
 3. Git ≥ 2.37.0
