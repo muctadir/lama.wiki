@@ -22,10 +22,9 @@ The tool was created to facilitate collaboration and peer feedback on labelled a
 
 ## Contributions
 The tool was created for the Final Bachelor Project at Eindhoven University of Technology by the following 9 students:
-V. Bogachenkova, T. Bradley, E.J. Costa Martins, V. Fürst, B. Henkemans, J.L.O. Jansen, L.C. Lavin, L.V. Nguyen, A. Olteniceanu
+V. Bogachenkova*, T. Bradley, E.J. Costa Martins*, V. Fürst, B. Henkemans, J.L.O. Jansen*, L.C. Lavin, L.V. Nguyen, A. Olteniceanu
 
 The project was supervised by:
 H.M. Muctadir and A.Serebrenik
 
-The project was published to JOSS by the following 3 students:
-V. Bogachenkova, E.J. Costa Martins and J.L.O. Jansen
+*Published the project to JOSS 
