@@ -3,7 +3,7 @@
 Welcome to the wiki for LaMa. 
 
 ## Installation
-
+[Link to the Installation Procedure](https://github.com/muctadir/lama/wiki/Installation-Procedure)
 ## Guide to the interface
 [Link to User Manual](https://github.com/muctadir/lama/wiki/Guide-to-interface)
 
