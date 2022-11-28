@@ -1,1 +1,0 @@
-Here we outline the installation procedure to be able to use this application locally
